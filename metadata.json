@@ -1,0 +1,6 @@
+{
+  "name": "OpenCity: Harbor District",
+  "description": "Redesigned 3D open-world action sandbox powered by a custom high-performance Three.js TypeScript engine using OpenCity's map, characters, vehicles, and authored district.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
